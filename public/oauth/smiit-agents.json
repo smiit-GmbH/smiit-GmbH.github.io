@@ -1,0 +1,17 @@
+{
+  "client_id": "https://www.smiit.de/oauth/smiit-agents.json",
+  "client_name": "smiit Agents",
+  "client_uri": "https://www.smiit.de/",
+  "redirect_uris": [
+    "https://agents.smiit.de/smiit/holvi/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "user:openfinance_profile:read banking:read bookkeeping:read"
+}
